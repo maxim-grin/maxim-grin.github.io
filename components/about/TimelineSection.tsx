@@ -84,24 +84,12 @@ function TimelinePeriodCard({
         </span>
       </div>
       <TechRow icons={icons} />
-      {entryType === "experience" && details?.length ? (
+      {details?.length ? (
         <>
           <div style={{ marginTop: "1rem", marginBottom: "0.5rem" }}>
             <strong>Work Details</strong>
           </div>
           <ul>{details?.map((item) => <li key={item}>{item}</li>)}</ul>
-        </>
-      ) : null}
-      {entryType === "education" && tech_stacks?.length ? (
-        <>
-          <div style={{ marginTop: "1rem", marginBottom: "0.5rem" }}>
-            <strong>Coursework</strong>
-          </div>
-          <ul>
-            {tech_stacks.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
         </>
       ) : null}
     </article>
