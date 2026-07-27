@@ -44,11 +44,9 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
           "Terraform",
           "Docker",
           "Node.js",
-          "Golang",
           "DataDog",
           "Helm",
           "Istio",
-          "Docker",
           "Prometheus",
           "Grafana",
           "OpenTelemetry",
@@ -112,6 +110,12 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
           "Reduced production issues by improving deployment workflows, documentation, and cross-team collaboration",
         ],
       },
+    ]
+  },
+  {
+    type: "experience",
+    title: "Principal Software Engineer",
+    periods: [
       {
         organization: "Native Ads Inc",
         role: "Principal Software Engineer",

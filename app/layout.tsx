@@ -15,21 +15,13 @@ export const metadata: Metadata = {
 
 const banner = (
   <Banner storageKey="some-key">
-    Open to AI related Platform Engineer, DevOps, SRE Roles in Seattle(US) or
-    Vancouver(BC) • Available for onsite/hybrid.
+    Open to AI related Platform Engineer, DevOps, SRE Roles in Calgary, AB or USA (California and Florida) • Available for remote/onsite/hybrid.
   </Banner>
 );
 const navbar = (
   <Navbar
     logo={
       <>
-        <Image
-          src="/images/general/logo.webp"
-          alt="Maxym Gryn logo"
-          width={48}
-          height={48}
-          className="mr-2 inline-block"
-        />
         <span className="font-semibold">Maxym Gryn</span>
       </>
     }

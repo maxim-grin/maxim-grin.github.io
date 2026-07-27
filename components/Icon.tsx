@@ -90,7 +90,7 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       type: IconType.Tech,
       techType: TechType.Languages,
       href: "https://www.scala-lang.org",
-      filename: "scala.svg",
+      filename: "scala.png",
     },
     JavaScript: {
       type: IconType.Tech,
@@ -180,7 +180,7 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       type: IconType.Tech,
       techType: TechType.CloudInfra,
       href: "https://helm.sh/",
-      filename: "Helm.svg",
+      filename: "Helm.png",
     },
     NGINX: {
       type: IconType.Tech,
@@ -278,12 +278,6 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       href: "https://docs.pytest.org",
       filename: "Pytest.svg",
     },
-    Pydantic: {
-      type: IconType.Tech,
-      techType: TechType.BackendWeb,
-      href: "https://docs.pydantic.dev",
-      filename: "Pydantic.png",
-    },
     Terraform: {
       type: IconType.Tech,
       techType: TechType.CloudInfra,
@@ -360,13 +354,13 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       type: IconType.Tech,
       techType: TechType.DataMl,
       href: "https://www.postgresql.org",
-      filename: "postgresql.svg",
+      filename: "postgresql.png",
     },
     Redis: {
       type: IconType.Tech,
       techType: TechType.DataMl,
       href: "https://redis.io",
-      filename: "Redis.svg",
+      filename: "redis.png",
     },
   },
   [IconType.Company]: {

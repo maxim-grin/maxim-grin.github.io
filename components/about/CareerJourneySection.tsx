@@ -19,39 +19,14 @@ const CURRENT_PRIORITY = [
 
 const INTRO_PARAGRAPHS: ReactNode[] = [
   [
-    "👋 Welcome! I started documenting my journey as a software engineer after being inspired by ",
-    <Link
-      key="intro-phd-grind"
-      href="https://www.goodreads.com/en/book/show/15731248-the-ph-d-grind"
-    >
-      The Ph.D. Grind: A Ph.D. Student Memoir, Philip J. Guo
-    </Link>,
-    ", in which he chronicles his six-year pursuit of a Ph.D. in Computer Science at Stanford University from 2006 to 2012.",
+    "Welcome. I began my career over 20 years ago as a Software Engineer in Ukraine. Early on, I found myself drawn beyond application code to software architecture, infrastructure, and security. Many problems cannot be solved with code alone—they often stem from tooling, system design, or even organizational processes."
   ],
   [
-    "😇 A software engineering career is also a pursuit of ",
-    <Link
-      key="intro-craftsmanship"
-      href="https://manifesto.softwarecraftsmanship.org/"
-    >
-      craftsmanship
-    </Link>,
-    ". It means reading broadly, learning deeply, and striving to solve real problems with simpler, more elegant code.",
+    "This perspective shaped how I approach engineering: it is more effective to prevent issues than to react to them. Building resilient systems, establishing clear processes, and preparing for failure became core principles in my work."
   ],
   [
-    "🎨 Through this journal and the spirit of craftsmanship, I see computer programming as ultimately a form of art, an idea championed by ",
-    <Link key="intro-knuth" href="https://en.wikipedia.org/wiki/Donald_Knuth">
-      Donald Knuth
-    </Link>,
-    ", who underscored that view in ",
-    <Link
-      key="intro-taocp"
-      href="https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming"
-    >
-      The Art of Computer Programming
-    </Link>,
-    ".",
-  ],
+    "About six years ago, I transitioned into a DevOps and Platform Engineering role to focus fully on these areas. I found this path more aligned with my interests, allowing me to work at the intersection of infrastructure, developer experience, and system reliability."
+  ]
 ];
 
 export function CareerJourneySection() {
