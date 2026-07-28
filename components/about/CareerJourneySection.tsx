@@ -5,21 +5,23 @@ import { Icon, IconType } from "@/components/Icon";
 import { CURRENT_STATUS } from "@/components/about/data";
 
 const CURRENT_PRIORITY = [
-  "Python",
-  "Golang",
-  "JavaScript",
-  "TypeScript",
   "Terraform",
   "Kubernetes",
   "Docker",
+  "ClaudeCode",
+  "Ollama",
   "AWS",
   "Azure",
   "GCP",
+  "Python",
+  "TypeScript",
+  "Golang",
+  "Linux",
 ];
 
 const INTRO_PARAGRAPHS: ReactNode[] = [
   [
-    "Welcome. I began my career over 20 years ago as a Software Engineer in Ukraine. Early on, I found myself drawn beyond application code to software architecture, infrastructure, and security. Many problems cannot be solved with code alone—they often stem from tooling, system design, or even organizational processes."
+    "Welcome. I began my career over 20 years ago as a Software Engineer in Ukraine. Early on, I found myself drawn beyond application code to software architecture, infrastructure, and security. Many problems cannot be solved with code alone, they often stem from tooling, system design, or even organizational processes."
   ],
   [
     "This perspective shaped how I approach engineering: it is more effective to prevent issues than to react to them. Building resilient systems, establishing clear processes, and preparing for failure became core principles in my work."

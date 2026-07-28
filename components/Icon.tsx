@@ -9,6 +9,7 @@ export enum IconType {
 
 export enum TechType {
   Languages = "Languages",
+  AI = "AI",
   BackendWeb = "Backend & Web",
   CloudInfra = "Cloud & Infra",
   DevOpsCiCd = "DevOps & CI/CD",
@@ -120,7 +121,7 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       type: IconType.Tech,
       techType: TechType.BackendWeb,
       href: "https://nextjs.org/",
-      filename: "NextJS.svg",
+      filename: "nextjs.png",
     },
     Cloudflare: {
       type: IconType.Tech,
@@ -150,37 +151,37 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       type: IconType.Tech,
       techType: TechType.CloudInfra,
       href: "https://opentelemetry.io",
-      filename: "Opentelemetry.svg",
+      filename: "opentelemetry.webp",
     },
     HiveMQ: {
       type: IconType.Tech,
       techType: TechType.CloudInfra,
       href: "https://www.hivemq.com",
-      filename: "HiveMQ.svg",
+      filename: "hivemq.webp",
     },
     Datadog: {
       type: IconType.Tech,
       techType: TechType.CloudInfra,
       href: "https://www.datadoghq.com/",
-      filename: "datadog.svg",
+      filename: "datadog.jpg",
     },
     Splunk: {
       type: IconType.Tech,
       techType: TechType.CloudInfra,
       href: "https://www.splunk.com",
-      filename: "Splunk.svg",
+      filename: "splunk.jpeg",
     },
     RabbitMQ: {
       type: IconType.Tech,
       techType: TechType.CloudInfra,
       href: "https://www.rabbitmq.com",
-      filename: "rabbitmq.svg",
+      filename: "rabbitmq.png",
     },
     Helm: {
       type: IconType.Tech,
       techType: TechType.CloudInfra,
       href: "https://helm.sh/",
-      filename: "Helm.png",
+      filename: "helm.png",
     },
     NGINX: {
       type: IconType.Tech,
@@ -192,13 +193,13 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       type: IconType.Tech,
       techType: TechType.BackendWeb,
       href: "https://httpd.apache.org",
-      filename: "apache.svg",
+      filename: "apache.png",
     },
     Salesforce: {
       type: IconType.Tech,
       techType: TechType.CloudInfra,
       href: "https://www.salesforce.com",
-      filename: "salesforce.svg",
+      filename: "salesforce.png",
     },
     NPM: {
       type: IconType.Tech,
@@ -211,12 +212,6 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       techType: TechType.BackendWeb,
       href: "https://tailwindcss.com/",
       filename: "TailwindCSS.svg",
-    },
-    "HashiCorp Vault": {
-      type: IconType.Tech,
-      techType: TechType.CloudInfra,
-      href: "https://www.hashicorp.com/products/vault",
-      filename: "HashiCorpVault.svg",
     },
     TypeScript: {
       type: IconType.Tech,
@@ -264,7 +259,7 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       type: IconType.Tech,
       techType: TechType.DevOpsCiCd,
       href: "https://docs.github.com/en",
-      filename: "Github.svg",
+      filename: "github.png",
     },
     "VS-Code": {
       type: IconType.Tech,
@@ -362,6 +357,36 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       href: "https://redis.io",
       filename: "redis.png",
     },
+    GithubCopilot: {
+      type: IconType.Tech,
+      techType: TechType.AI,
+      href: "https://github.com/features/copilot",
+      filename: "githubcopilot.jpg",
+    },
+    ClaudeCode: {
+      type: IconType.Tech,
+      techType: TechType.AI,
+      href: "https://claude.com/product/claude-code",
+      filename: "claudecode.webp",
+    },
+    OpenCode: {
+      type: IconType.Tech,
+      techType: TechType.AI,
+      href: "https://opencode.ai",
+      filename: "opencode.png",
+    },
+    OpenAICodex: {
+      type: IconType.Tech,
+      techType: TechType.AI,
+      href: "https://openai.com/codex/",
+      filename: "openiacodex.png",
+    },
+    Ollama: {
+      type: IconType.Tech,
+      techType: TechType.AI,
+      href: "https://ollama.com",
+      filename: "ollama.png",
+    },
   },
   [IconType.Company]: {
     "HP Inc": {
@@ -378,6 +403,11 @@ export const ICON_DATA: Record<IconType, Record<string, IconDefinition>> = {
       type: IconType.Company,
       href: "https://www.nativeads.com",
       filename: "nativeads.jpg",
+    },
+    "Open-Source Projects": {
+      type: IconType.Company,
+      href: "https://github.com/maxim-grin",
+      filename: "opensource.jpg",
     },
   },
 };

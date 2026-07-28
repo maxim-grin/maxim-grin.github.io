@@ -4,29 +4,66 @@ export const SOCIAL_LINKS: SocialLink[] = [
   {
     alt: "My GitHub profile",
     href: "https://github.com/maxim-grin",
-    src: "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg",
+    src: "/icons/tech/github.png",
   },
   {
     alt: "Maxym Gryn",
     href: "https://linkedin.com/in/maximgrin",
-    src: "https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg",
+    src: "/icons/tech/linkedin.png",
   },
 ];
 
 export const CURRENT_STATUS: string[] = [
-  "🎵️🎶️ I'm exploring AI, backend systems, microservices, system design, DevOps, SRE, and platform engineering.",
-  "🍻️🥂️ I'm looking to collaborate on more interesting open-source projects.",
-  "☯️❤️ Fun fact: Life is a precious journey that happens only once in the universe, so enjoy it every day.",
+  "I'm exploring AI, backend systems, microservices, system design, DevOps, SRE, and platform engineering.",
+  "I'm looking to collaborate on more interesting open-source projects.",
+  "Fun fact: Life is a precious journey that happens only once in the universe, so enjoy it every day.",
 ];
 
 export const TIMELINE_ENTRIES: TimelineEntry[] = [
   {
     type: "experience",
-    title: "DevOps Platform Engineer",
+    title: "Senior DevOps & AI Engineer",
+    periods: [
+      {
+        organization: "Open-Source Projects",
+        role: "Independent Platform & AI Engineering",
+        location: "Calgary, Alberta, Canada · Remote",
+        startTime: "2026-04",
+        endTime: "Present",
+        icons: [
+          "Python",
+          "JavaScript",
+          "TypeScript",
+          "Bash",
+          "AWS",
+          "Azure",
+          "GCP",
+          "Cloudflare",
+          "GitHub",
+          "Kubernetes",
+          "Terraform",
+          "Docker",
+          "Node.js",
+          "ClaudeCode",
+          "Ollama",
+          "Redis",
+          "PostgreSQL"
+        ],
+        details: [
+          "agent-sandbox: Docker sandbox framework letting an LLM agent autonomously clone, build, test and run arbitrary repositories under hard isolation: per-run networks and volumes, cap_drop: ALL, no-new-privileges, non-root execution, secrets over env vars, and no Docker socket exposure. Pluggable stack definitions cover Node/Redis, Node/PostgreSQL and .NET, with a mock mode that runs the pipeline offline and deterministically.",
+          "shift-handoff: Python service that collects overnight PagerDuty, Alertmanager, Kubernetes and Loki/CloudWatch data, correlates and deduplicates alerts, and uses an LLM to generate a prioritized shift briefing in Slack. Runs as a Kubernetes CronJob; degrades per-collector rather than failing the run. (Proof of concept.)",
+          "azure_report_portal: Terraform reference architecture for a secured document-generation service on Azure: Entra ID auth, APIM JWT validation and rate limiting, Functions, time-limited Blob SAS URLs and ACS email, built on managed identities, private endpoints, Key Vault and remote state throughout.",
+        ],
+      },
+    ],
+  },
+  {
+    type: "experience",
+    title: "Senior DevOps Platform Engineer",
     periods: [
       {
         organization: "HP Inc",
-        role: "DevOps Platform Engineer",
+        role: "Senior DevOps Platform Engineer",
         location: "Calgary, Alberta, Canada · Remote",
         startTime: "2020-05",
         endTime: "2026-04",
@@ -46,12 +83,15 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
           "Node.js",
           "DataDog",
           "Helm",
+          "Nginx",
           "Istio",
+          "Cloudflare",
           "Prometheus",
           "Grafana",
           "OpenTelemetry",
           "HiveMQ",
           "Redis",
+          "GithubCopilot"
 
         ],
         details: [
@@ -85,7 +125,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       {
         organization: "Canada Drives Inc",
         role: "Senior Software Engineer",
-        location: "Vancouver, British Columbia, Canada",
+        location: "Vancouver, British Columbia, Canada · On-site",
         startTime: "2018-01",
         endTime: "2020-03",
         icons: [
@@ -114,12 +154,12 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
   },
   {
     type: "experience",
-    title: "Principal Software Engineer",
+    title: "Principal Software Engineer | Engineering Lead",
     periods: [
       {
         organization: "Native Ads Inc",
-        role: "Principal Software Engineer",
-        location: "Vancouver, British Columbia, Canada",
+        role: "Principal Software Engineer | Engineering Lead",
+        location: "Vancouver, British Columbia, Canada · On-site & Remote",
         startTime: "2008-07",
         endTime: "2018-01",
         icons: [
