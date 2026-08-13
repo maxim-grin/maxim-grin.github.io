@@ -30,6 +30,7 @@
     "*.{md,mdx}": "pnpm run mdlint-pre-commit"
   },
   "dependencies": {
+    "@next/third-parties": "^16.2.12",
     "@radix-ui/react-dialog": "^1.1.15",
     "@tailwindcss/postcss": "^4.1.18",
     "class-variance-authority": "^0.7.1",

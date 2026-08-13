@@ -7,6 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { NextraSearchDialog } from "@/components/nextra-search-dialog";
 import { getPagesFromPageMap } from "@/lib/getPagesFromPageMap";
+import { GoogleAnalytics } from '@next/third-parties/google'
 
 export const metadata: Metadata = {
   // Define your metadata here
@@ -113,11 +114,12 @@ export default async function RootLayout({ children }) {
           docsRepositoryBase="https://github.com/maxim-grin/maxim-grin.github.io/tree/main"
           footer={footer}
           search={<NextraSearchDialog pages={pages} />}
-          // ... Your additional layout options
+        // ... Your additional layout options
         >
           {children}
         </Layout>
       </body>
+      <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID ?? ''} />
     </html>
   );
 }

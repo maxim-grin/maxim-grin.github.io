@@ -6,17 +6,16 @@ import { CURRENT_STATUS } from "@/components/about/data";
 
 const CURRENT_PRIORITY = [
   "Terraform",
-  "Kubernetes",
-  "Docker",
+  "Azure",
+  "AWS",
+  "GCP",
   "ClaudeCode",
   "Ollama",
-  "AWS",
-  "Azure",
-  "GCP",
   "Python",
   "TypeScript",
-  "Golang",
   "Linux",
+  "Kubernetes",
+  "Docker",
 ];
 
 const INTRO_PARAGRAPHS: ReactNode[] = [
